@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="shortcut icon" href="assets/image/icon.svg" type="image/x-icon">
+
+    <title>PICABOO</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-zR2Th81p9p/u0Q6q6JWZB6541nKPWFmCSP54hRM0j2D/P6syob2noVG4qN6icW1S/7ZMq1gL84Zv4apnSJ0yQ"  
+        crossorigin="anonymous" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body>
+
+    <header class="header">
+
+        <a href="file:///D:/picaboo/PICABOO.html#home" class="logo"> <i class="fa-duotone fa-solid fa-camera"></i>
+            <span> PIC</span>ABOO </a>
+        <nav class="navbar">
+            <a href="file:///D:/picaboo/PICABOO.html#home">home</a>
+            <a href="file:///D:/picaboo/PICABOO.html#features">features</a>
+            <a href="file:///D:/picaboo/PICABOO.html#product">product</a>
+            <a href="file:///D:/picaboo/PICABOO.html#review">review</a>
+        </nav>
+
+        <div class="icons">
+            <div class="fas fa-bars" id="menu-btn"></div>
+            <div class="fas fa-search" id="search-btn"></div>
+            <div class="fas fa-shopping-cart" id="cart-btn"></div>
+            <div class="fas fa-user" id="login-btn"></div>
+        </div>
+
+        <form action="" class="search-form">
+            <input type="search" id="search-box" placeholder="search here...">
+            <label for="search-box" class="fas fa-search"></label>
+        </form>
+
+        <div class="shopping-cart" id="shopping-cart">
+            <div class="box">
+                <i class="fas fa-trash"></i>
+                <img src="assets/image/cam4.jpg" alt="">
+                <div class="content">
+                    <h3>picaboo EOS R</h3>
+                    <span class="price">₱10,999</span>
+                    <span class="quantity">qty : 1</span>
+                </div>
+            </div>
+
+            <div class="box">
+                <i class="fas fa-trash"></i>
+                <img src="assets/image/cam5.jpg" alt="">
+                <div class="content">
+                    <h3>Picaboo PowerShot colorful</h3>
+                    <span class="price">₱12,999</span>
+                    <span class="quantity">qty : 1</span>
+                </div>
+            </div>
+
+            <div class="box">
+                <i class="fas fa-trash"></i>
+                <img src="assets/image/black.jfif" alt="">
+                <div class="content">
+                    <h3>Picaboo EOS R2</h3>
+                    <span class="price">₱15,999</span>
+                    <span class="quantity">qty : 1</span>
+                </div>
+            </div>
+
+            <div class="total"> total : ₱17,997</div>
+            <a class="btn" id="checkbtn">checkout</a>
+        </div>
+
+        <form action="" class="login-form">
+            <h3>login now</h3>
+            <input type="email" placeholder="your email" class="box">
+            <input type="password" placeholder="your password" class="box">
+            <p> <a href="#">forgot your password?</a></p>
+            <p> <a href="#">dont have an account?</a></p>
+            <input type="submit" value="login now" class="btn">
+        </form>
+    </header>
+
+
+    <div class="prod-container">
+        <div class="prod-img">
+            <img src="assets/image/black3.jfif" alt="">
+        </div>
+        <div class="details">
+            <h3>Picaboo PowerShot G1 X<br></h3>
+            <h4>Product Details</h4>
+            <p> <span>Sensor: </span> 1.5-inch CMOS sensor <br>
+                <span>Resolution: </span> 12.8 megapixels <br>
+                <span>Lens: </span> 24-112mm f/2.8-5.8 (equivalent to 35mm) <br>
+                <span>Display: </span> 3.0-inch vari-angle LCD screen (461,000 dots) <br>
+                <span>Video: </span> Full HD 1080p video at 24 fps <br>
+                <span>Image Processor: </span> Canon DIGIC 5 processor <br>
+                <span>ISO Range: </span> 100-12,800 <br>
+                <span>Autofocus: </span> Fast AF system with manual focus ring <br>
+                <span>Continuous Shooting: </span> Up to 4.5 fps <br>
+                <span>Connectivity: </span> No built-in Wi-Fi (but can be used with optional wireless adapter) <br>
+                <span>Battery: </span> Canon NB-10L rechargeable battery <br>
+                <span>Dimensions: </span> 116.8 x 80.3 x 64.7 mm (4.6 x 3.2 x 2.5 inches) <br>
+                <span>Weight: </span> Approx. 534g (1.18 lbs) with battery and memory card <br>
+            </p>
+
+
+            <div class="price">
+                <h2>₱20,999</h2>
+                <a href="#">Buy Now</a>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="recommendation">
+        <h4>Recommendation</h4>
+        <div class="swiper reco-img">
+
+            <div class="swiper-wrapper">
+
+
+                <div class="swiper-slide box">
+                    <img src="assets/image/cam4.jpg" alt="">
+                    <h3>picaboo EOS R</h3>
+                    <div class="price">₱10,999</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="picaboo EOS R.html" class="btn"> View</a>
+                </div>
+
+                <div class="swiper-slide box">
+                    <img src="assets/image/cam2.jpg" alt="">
+                    <h3>Picaboo EOS R7</h3>
+                    <div class="price">₱15,999</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="Picaboo EOS R7 realone.html" class="btn"> View</a>
+                </div>
+
+                <div class="swiper-slide box">
+                    <img src="assets/image/cam3.jpg" alt="">
+                    <h3>Picaboo EOS R50</h3>
+                    <div class="price">₱25,124</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="Picaboo EOS R50.html" class="btn"> View</a>
+                </div>
+
+                <div class="swiper-slide box">
+                    <img src="assets/image/cam5.jpg" alt="">
+                    <h3>Picaboo PowerShot colorful</h3>
+                    <div class="price">₱12,999</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="Picaboo  PowerShot colorful.html" class="btn"> View</a>
+                </div>
+
+
+
+                <div class="swiper-slide box">
+                    <img src="assets/image/black.jfif" alt="">
+                    <h3>Picaboo EOS R2</h3>
+                    <div class="price">₱15,999</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="Picaboo EOS R2.html" class="btn"> View</a>
+                </div>
+
+                <div class="swiper-slide box">
+                    <img src="assets/image/black2.jfif" alt="">
+                    <h3>Picaboo EOS R16</h3>
+                    <div class="price">₱15,999</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="Picaboo EOS R16.html" class="btn"> View</a>
+                </div>
+
+                <div class="swiper-slide box">
+                    <img src="assets/image/picaboo.jpg" alt="">
+                    <h3>Picaboo EOS R12</h3>
+                    <div class="price">₱15,999</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <i class="fas fa-star-o"></i>
+                    </div>
+                    <a href="file:///D:/picaboo/Picaboo EOS R7.html" class="btn"> View</a>
+                </div>
+
+
+                <div class="swiper-slide box">
+                    <img src="assets/image/black7.jfif" alt="">
+                    <h3>Picaboo Vixia Series</h3>
+                    <div class="price">₱40,800</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <i class="fas fa-star-o"></i>
+                    </div>
+                    <a href="Picaboo Vixia Series.html" class="btn"> View</a>
+                </div>
+
+
+                <div class="swiper-slide box">
+                    <img src="assets/image/black1.jfif" alt="">
+                    <h3>Picaboo Vixia HF R800</h3>
+                    <div class="price">₱22,200</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="Picaboo Vixia HF R800.html" class="btn"> View</a>
+                </div>
+
+                <div class="swiper-slide box">
+                    <img src="assets/image/black3.jfif" alt="">
+                    <h3>Picaboo Vixia GX (4K Camcorder)</h3>
+                    <div class="price">₱35,700</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="Picaboo Vixia GX (4K Camcorder).html" class="btn"> View</a>
+                </div>
+
+                <div class="swiper-slide box">
+                    <img src="assets/image/black8.jfif" alt="">
+                    <h3>Picaboo Vixia GX10 (4K Camcorder)</h3>
+                    <div class="price">₱88,200</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="Picaboo Vixia GX10 (4K Camcorder).html" class="btn"> View</a>
+                </div>
+
+                <div class="swiper-slide box">
+                    <img src="assets/image/black9.jfif" alt="">
+                    <h3>Picaboo Vixia HF G60rr</h3>
+                    <div class="price">₱70,999</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="Picaboo Vixia HF G60rr.html" class="btn"> View</a>
+                </div>
+
+                <div class="swiper-slide box">
+                    <img src="assets/image/black10.jfif" alt="">
+                    <h3>Picaboo Vixia HF G60</h3>
+                    <div class="price">₱68,999</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="Picaboo Vixia HF G60.html" class="btn"> View</a>
+                </div>
+
+
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <section class="footer">
+        <div class="box-container">
+
+
+            <div class="box">
+                <h3><i class="fas fa-camera"></i> <span>PIC</span>ABOO </h3>
+                <p>Follow us</p>
+                <div class="share">
+                    <a href="https://www.facebook.com/groups/535489165783359" class="fab fa-facebook-f"></a>
+                    <a href="" class="fab fa-instagram"></a>
+                    <a href="https://www.youtube.com/watch?v=xvFZjo5PgG0" class="fab fa-youtube"></a>
+                </div>
+            </div>
+
+            <div class="box">
+                <h3>contact info</h3>
+                <a href="" class="links"> <i class="fas fa-phone"></i> 098-472-54879 </a>
+                <a href="" class="links"> <i class="fas fa-phone"></i> 092-634-25345 </a>
+                <a href="" class="links"> <i class="fas fa-phone"></i> 097-867-75454 </a>
+                <a href="" class="links"> <i class="fas fa-envelope"></i> PBcontact@gmail.com </a>
+                <a href="" class="links"> <i class="fas fa-map-marker-alt"></i> sa bahay nyo po </a>
+            </div>
+
+            <div class="box">
+                <h3>go to</h3>
+                <a href="file:///D:/picaboo/PICABOO.html#home" class="links"> <i class="fas fa-arrow-right"></i> home
+                </a>
+                <a href="file:///D:/picaboo/PICABOO.html#features" class="links"> <i class="fas fa-arrow-right"></i>
+                    features </a>
+                <a href="file:///D:/picaboo/PICABOO.html#about" class="links"> <i class="fas fa-arrow-right"></i> about
+                    us </a>
+                <a href="file:///D:/picaboo/PICABOO.html#product" class="links"> <i class="fas fa-arrow-right"></i>
+                    product </a>
+                <a href="file:///D:/picaboo/PICABOO.html#review" class="links"> <i class="fas fa-arrow-right"></i>
+                    review </a>
+            </div>
+
+            <div class="box">
+                <h3>Stay updated!</h3>
+                <p>Let us send you an Email</p>
+                <input type="email" placeholder="your email" class="email">
+                <input type="submit" value="Send" class="btn">
+            </div>
+
+
+
+        </div>
+
+        <div class="creds">created by <span>GROUP 3</span> </div>
+
+    </section>
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
